@@ -1,0 +1,14 @@
+C:\Users\hdpre\OneDrive\Desktop\NetProjects\BankSim\bin\Debug\net10.0\BankSim.exe
+C:\Users\hdpre\OneDrive\Desktop\NetProjects\BankSim\bin\Debug\net10.0\BankSim.deps.json
+C:\Users\hdpre\OneDrive\Desktop\NetProjects\BankSim\bin\Debug\net10.0\BankSim.runtimeconfig.json
+C:\Users\hdpre\OneDrive\Desktop\NetProjects\BankSim\bin\Debug\net10.0\BankSim.dll
+C:\Users\hdpre\OneDrive\Desktop\NetProjects\BankSim\bin\Debug\net10.0\BankSim.pdb
+C:\Users\hdpre\OneDrive\Desktop\NetProjects\BankSim\obj\Debug\net10.0\BankSim.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hdpre\OneDrive\Desktop\NetProjects\BankSim\obj\Debug\net10.0\BankSim.AssemblyInfoInputs.cache
+C:\Users\hdpre\OneDrive\Desktop\NetProjects\BankSim\obj\Debug\net10.0\BankSim.AssemblyInfo.cs
+C:\Users\hdpre\OneDrive\Desktop\NetProjects\BankSim\obj\Debug\net10.0\BankSim.csproj.CoreCompileInputs.cache
+C:\Users\hdpre\OneDrive\Desktop\NetProjects\BankSim\obj\Debug\net10.0\BankSim.dll
+C:\Users\hdpre\OneDrive\Desktop\NetProjects\BankSim\obj\Debug\net10.0\refint\BankSim.dll
+C:\Users\hdpre\OneDrive\Desktop\NetProjects\BankSim\obj\Debug\net10.0\BankSim.pdb
+C:\Users\hdpre\OneDrive\Desktop\NetProjects\BankSim\obj\Debug\net10.0\BankSim.genruntimeconfig.cache
+C:\Users\hdpre\OneDrive\Desktop\NetProjects\BankSim\obj\Debug\net10.0\ref\BankSim.dll
